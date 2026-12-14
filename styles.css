@@ -319,6 +319,7 @@ main.content {
   gap: 1.3rem;
   grid-template-columns: 3rem minmax(0, 1fr);
   padding: 2rem 0;
+  scroll-margin-top: 5rem;
 }
 
 .pub-number {
@@ -337,6 +338,10 @@ main.content {
   flex-wrap: wrap;
   gap: 0.55rem;
   margin: 1rem 0;
+}
+
+.pub-links > p {
+  display: contents;
 }
 
 .pub-link {
