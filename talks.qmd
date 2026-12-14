@@ -18,13 +18,37 @@ Selected presentations on lattice Yang–Mills theory, random matrix theory, and
 ::: {.talk-list}
 ::: {.talk}
 ::: {.talk-year}
+Oct 2026
+:::
+
+::: {.talk-details}
+### Perimeter and Area Law for Lattice Yang–Mills Theories
+
+Courant Probability and Mathematical Physics Seminar
+:::
+:::
+
+::: {.talk}
+::: {.talk-year}
+Sep 2026
+:::
+
+::: {.talk-details}
+### Perimeter and Area Law for Lattice Yang–Mills Theories
+
+Columbia Probability Seminar
+:::
+:::
+
+::: {.talk}
+::: {.talk-year}
 Jul 2026
 :::
 
 ::: {.talk-details}
 ### Expanded Regime of Area Law for Lattice Yang–Mills Theories
 
-International Congress of Mathematics
+International Congress of Mathematicians
 :::
 :::
 
@@ -60,7 +84,7 @@ Mar 2026
 ::: {.talk-details}
 ### From Weingarten Functions to Random Trees and the Brownian CRT
 
-Northeastern Sectional Meeting of the American Mathematical Society
+2026 Spring Eastern Sectional Meeting of the American Mathematical Society · Boston College
 :::
 :::
 
@@ -145,7 +169,7 @@ MIT Integrable Probability Seminar
 
 ### Formalization of QFT: Osterwalder–Schrader Axioms for the Free Field in Lean 4
 
-International Conference on Machine Learning
+International Conference on Machine Learning (ICML)
 :::
 
 ::: {.poster-card}

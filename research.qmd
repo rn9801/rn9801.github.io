@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description: "Publications, preprints, and academic service by Ron Nissim."
+description: "Publications, preprints, work in preparation, research assessments, and academic service by Ron Nissim."
 toc: true
 toc-title: "On this page"
 ---
@@ -10,16 +10,40 @@ toc-title: "On this page"
 
 # Research
 
-My research lies at the intersection of **probability theory** and **mathematical physics**. I am particularly interested in lattice Yang–Mills theory, lattice spin systems, and topics in random matrix theory, including Weingarten calculus and $\beta$-ensembles.
+My research lies at the intersection of **probability theory** and **mathematical physics**. I study lattice Yang–Mills theory, constructive quantum field theory, and statistical mechanics. My work in random matrix theory includes Weingarten calculus and $\beta$-ensembles. I also use Lean to formalize results in mathematics and physics.
 
-<span class="note">Each entry includes links to the preprint and a short summary of the abstract.</span>
+<span class="note">Each publication and preprint includes links to the paper and a short abstract.</span>
 :::
 
 ## Preprints and forthcoming work
 
-::: {#paper-1 .publication}
+::: {#perimeter-law .publication}
 ::: {.pub-number}
 01
+:::
+
+::: {.pub-body}
+### Perimeter law lower bound for center-neutral Yang–Mills theories
+
+**Ron Nissim** · Preprint, 2026
+
+::: {.pub-links}
+[Manuscript](https://github.com/rn9801/Perimeter-law-lower-bound-for-center-neutral-Yang-Mills-theories/blob/main/paper/main.pdf){.pub-link}
+[Lean formalization](https://github.com/rn9801/Perimeter-law-lower-bound-for-center-neutral-Yang-Mills-theories){.pub-link}
+:::
+
+<details>
+<summary>Abstract</summary>
+<div class="abstract">
+For pure lattice Yang–Mills theories in dimension $d \geq 3$, this paper proves a perimeter law lower bound for rectangular Wilson loop expectations in center-neutral representations. The bound holds even at weak coupling, assuming the existence of a translation-invariant infinite-volume limit.
+</div>
+</details>
+:::
+:::
+
+::: {#paper-1 .publication}
+::: {.pub-number}
+02
 :::
 
 ::: {.pub-body}
@@ -43,7 +67,7 @@ This paper gives a rigorous proof of the physics prediction that lattice Yang–
 
 ::: {#paper-2 .publication}
 ::: {.pub-number}
-02
+03
 :::
 
 ::: {.pub-body}
@@ -60,30 +84,6 @@ This paper gives a rigorous proof of the physics prediction that lattice Yang–
 <summary>Abstract</summary>
 <div class="abstract">
 This work establishes a mass gap, proves uniqueness of the infinite-volume limit, and gives a new proof of the large-$N$ limit for $\mathrm{U}(N)$ lattice Yang–Mills theory in the 't Hooft regime. The argument represents the model as a random-environment $\mathrm{SU}(N)$ theory driven by a $\mathrm{U}(1)$ field, then combines cluster-expansion and Langevin-dynamics methods.
-</div>
-</details>
-:::
-:::
-
-::: {#paper-3 .publication}
-::: {.pub-number}
-03
-:::
-
-::: {.pub-body}
-### Expanded regimes of area law for lattice Yang–Mills theories
-
-Sky Cao, **Ron Nissim**, and Scott Sheffield · Under revision for *Annals of Probability* · Preprint, 2025
-
-::: {.pub-links}
-[arXiv](https://arxiv.org/abs/2505.16585){.pub-link}
-[PDF](https://arxiv.org/pdf/2505.16585){.pub-link}
-:::
-
-<details>
-<summary>Abstract</summary>
-<div class="abstract">
-This paper enlarges the parameter regimes in which area law is known for pure $\mathrm{U}(N)$ lattice Yang–Mills theories, particularly at large $N$. The proof treats the master loop equation as a linear inhomogeneous equation for Wilson-string expectations and controls its merger term through a truncated model.
 </div>
 </details>
 :::
@@ -139,9 +139,33 @@ This work gives a geometric derivation of the finite-$N$ master loop equation fo
 
 ## Published/Accepted
 
-::: {#paper-6 .publication}
+::: {#paper-3 .publication}
 ::: {.pub-number}
 06
+:::
+
+::: {.pub-body}
+### Expanded regimes of area law for lattice Yang–Mills theories
+
+Sky Cao, **Ron Nissim**, and Scott Sheffield · To appear in *Annals of Probability*
+
+::: {.pub-links}
+[arXiv](https://arxiv.org/abs/2505.16585){.pub-link}
+[PDF](https://arxiv.org/pdf/2505.16585){.pub-link}
+:::
+
+<details>
+<summary>Abstract</summary>
+<div class="abstract">
+This paper enlarges the parameter regimes in which area law is known for pure $\mathrm{U}(N)$ lattice Yang–Mills theories, particularly at large $N$. The proof treats the master loop equation as a linear inhomogeneous equation for Wilson-string expectations and controls its merger term through a truncated model.
+</div>
+</details>
+:::
+:::
+
+::: {#paper-6 .publication}
+::: {.pub-number}
+07
 :::
 
 ::: {.pub-body}
@@ -165,15 +189,16 @@ The dynamical framework for lattice Yang–Mills is used to prove Wilson's area 
 
 ::: {#paper-7 .publication}
 ::: {.pub-number}
-07
+08
 :::
 
 ::: {.pub-body}
 ### Sharp estimates for large $N$ Weingarten functions
 
-**Ron Nissim** · To appear in *Letters in Mathematical Physics*
+**Ron Nissim** · *Letters in Mathematical Physics* **116**, Article 130 (2026)
 
 ::: {.pub-links}
+[DOI](https://doi.org/10.1007/s11005-026-02162-9){.pub-link}
 [arXiv](https://arxiv.org/abs/2502.15892){.pub-link}
 [PDF](https://arxiv.org/pdf/2502.15892){.pub-link}
 :::
@@ -187,9 +212,34 @@ Weingarten functions compute Haar-measure integrals of matrix-entry polynomials 
 :::
 :::
 
+::: {#paper-9 .publication}
+::: {.pub-number}
+09
+:::
+
+::: {.pub-body}
+### Edgeworth-type expansion for the one-point distribution of the KPZ fixed point with a large height at a prior location
+
+**Ron Nissim** and Ruixuan Zhang · *Annales de l'Institut Henri Poincaré, Probabilités et Statistiques* **62**(2), 1455–1477 (2026)
+
+::: {.pub-links}
+[DOI](https://doi.org/10.1214/24-AIHP1536){.pub-link}
+[arXiv](https://arxiv.org/abs/2210.04999){.pub-link}
+[PDF](https://arxiv.org/pdf/2210.04999){.pub-link}
+:::
+
+<details>
+<summary>Abstract</summary>
+<div class="abstract">
+For the narrow-wedge KPZ fixed point, this paper studies the one-point distribution conditioned on a large height at an earlier spacetime location. The conditional law is shown to converge to the GUE Tracy–Widom distribution, and the next two correction terms are identified through derivatives of that distribution, producing an Edgeworth-type expansion.
+</div>
+</details>
+:::
+:::
+
 ::: {#paper-8 .publication}
 ::: {.pub-number}
-08
+10
 :::
 
 ::: {.pub-body}
@@ -209,30 +259,50 @@ Michael R. Douglas, Sarah Hoback, Anna Mei, and **Ron Nissim** · *3rd AI for Ma
 This project formalizes the construction of the free bosonic quantum field theory in four-dimensional Euclidean spacetime and verifies its Osterwalder–Schrader/Glimm–Jaffe axioms in the Lean 4 theorem prover. It serves as a proof of concept for translating extended arguments in mathematical physics into machine-checked proofs with the help of modern formalization tools.
 </div>
 </details>
-::: 
+:::
 :::
 
-::: {#paper-9 .publication}
+## Papers in preparation
+
+::: {.publication}
 ::: {.pub-number}
-09
+01
 :::
 
 ::: {.pub-body}
-### Edgeworth-type expansion for the one-point distribution of the KPZ fixed point with a large height at a prior location
+### Surface sum and large-$N$ limit for lattice Yang–Mills–Higgs
 
-**Ron Nissim** and Ruixuan Zhang · *Annales de l'Institut Henri Poincaré, Probabilités et Statistiques* **62**(2), 1455–1477 (2026)
-
-::: {.pub-links}
-[arXiv](https://arxiv.org/abs/2210.04999){.pub-link}
-[PDF](https://arxiv.org/pdf/2210.04999){.pub-link}
+**Ron Nissim**, Kayla Panner, and Jasper Shogren-Knaak
+:::
 :::
 
-<details>
-<summary>Abstract</summary>
-<div class="abstract">
-For the narrow-wedge KPZ fixed point, this paper studies the one-point distribution conditioned on a large height at an earlier spacetime location. The conditional law is shown to converge to the GUE Tracy–Widom distribution, and the next two correction terms are identified through derivatives of that distribution, producing an Edgeworth-type expansion.
-</div>
-</details>
+::: {.publication}
+::: {.pub-number}
+02
+:::
+
+::: {.pub-body}
+### From Weingarten functions to continuum random trees
+
+**Ron Nissim**
+:::
+:::
+
+## Research reports and assessments
+
+::: {.publication}
+::: {.pub-number}
+01
+:::
+
+::: {.pub-body}
+### Initial assessment of the OpenAI Yang–Mills construction
+
+Michael Douglas, Arthur Jaffe, **Ron Nissim**, and Fred Rajasekaran · 2026
+
+::: {.pub-links}
+[Assessment (PDF)](https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf){.pub-link}
+:::
 :::
 :::
 
